@@ -16,27 +16,23 @@
   "license": "MIT",
   "author": "ThatBobo",
   "type": "module",
-
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
-
   "exports": {
     ".": {
       "import": "./dist/index.js",
       "types": "./dist/index.d.ts"
     }
   },
-
   "files": [
     "dist"
   ],
-
   "scripts": {
     "test": "vitest",
     "build": "tsc -p tsconfig.build.json"
   },
-
   "devDependencies": {
+    "tsup": "^8.5.1",
     "vite": "^8.0.12",
     "vitest": "^4.1.6"
   },
